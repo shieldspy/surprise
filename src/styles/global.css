@@ -1,0 +1,61 @@
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --bg-obsidian: #07050f;
+    --bg-plum: #130d24;
+    --ink-ivory: #f6f1fc;
+    --ink-lavender: #d6c8ef;
+    --accent-gold: #f2d08a;
+    --accent-rose: #f1b4d0;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: var(--ink-ivory);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek scrollbar for desktop without adding clutter */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07050f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(216, 200, 248, 0.22);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(242, 208, 138, 0.45);
+}
+
+/* Focus visibility for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #f2d08a;
+  outline-offset: 3px;
+}

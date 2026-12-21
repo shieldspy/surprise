@@ -1,0 +1,8 @@
+{
+  "name": "AFREEN — The Unwritten Story",
+  "description": "A cinematic, interactive birthday journey created for Afreen Qazi on 25 December.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
